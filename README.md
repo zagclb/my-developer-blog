@@ -57,4 +57,19 @@
 -连接了java和mysql数据库
 - 使用 ResultSet 和 while(rs.next()) 读取文章数据。
 - 成功在java中输出了mysql数据库中的内容
-  
+
+## Day 9 - JDBC 新增文章（2026.12.03）
+
+    ### 学习内容
+    - 复习 JDBC 数据库连接、查询及资源释放。
+    - 掌握 executeUpdate() 和 SQL 参数绑定。
+    - 使用 Scanner 接收用户输入，并进行非空校验。
+
+    ### 项目进展
+    - 新增 ArticleInsertTest.java。
+    - 实现文章新增及 MySQL 数据持久化。
+    - 通过正常输入、空白输入及数据库查询测试。
+
+    ### 学习状态
+    - Day 9 验收通过。
+    - 后续需加强独立编程与 JDBC 知识巩固。
