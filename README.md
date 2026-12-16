@@ -85,3 +85,15 @@
     - 新增 ArticleFindByIdTest.java。
     - 实现按 ID 查询文章及查询失败提示。
     - 完成六项功能测试，均通过。
+
+## Day 11 - JDBC 修改与删除文章（2026.12.16）
+
+### 学习内容
+- 学习 UPDATE、DELETE 及受影响行数的判断。
+- 理解 JDBC 资源管理与 SQL 执行流程。
+- 学习 getGeneratedKeys() 获取自增主键。
+
+### 项目进展
+- 新增 ArticleUpdateTest.java 和 ArticleDeleteTest.java。
+- 优化文章新增功能，返回自动生成的 ID。
+- 完成 JDBC 基础 CRUD 功能及运行测试。

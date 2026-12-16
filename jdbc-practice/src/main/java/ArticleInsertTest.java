@@ -1,7 +1,4 @@
-import java.sql.Connection;
-import java.sql.DriverManager;
-import java.sql.PreparedStatement;
-import java.sql.SQLException;
+import java.sql.*;
 import java.util.Scanner;
 
 public class ArticleInsertTest {
@@ -31,12 +28,12 @@ public class ArticleInsertTest {
             return;
         }
 
-        try (Connection conn = DriverManager.getConnection(url,username,password)){
+        try (Connection conn = DriverManager.getConnection(url, username, password)) {
 
             System.out.println("数据库连接成功！");
             String sql = "INSERT INTO articles(title,author,content) VALUES (?,?,?)";
 
-            try ( PreparedStatement stmt = conn.prepareStatement(sql)){
+            try (PreparedStatement stmt = conn.prepareStatement(sql, Statement.RETURN_GENERATED_KEYS)) {
 
                 stmt.setString(1, title);
                 stmt.setString(2, author);
@@ -44,18 +41,18 @@ public class ArticleInsertTest {
                 int rows = stmt.executeUpdate();
 
                 if (rows == 1) {
-                    System.out.println("新增成功");
-                } else {
-                    System.out.println("失败");
+                    try (ResultSet rs = stmt.getGeneratedKeys()) {
+                        if (rs.next()) {
+                            System.out.println("新增成功，文章ID：" + rs.getInt(1));
+                        } else {
+                            System.out.println("失败");
+                        }
+                    }
                 }
 
 
             }
-
-
-
-
         }
-    }
 
+    }
 }
