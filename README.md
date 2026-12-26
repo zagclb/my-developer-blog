@@ -97,3 +97,15 @@
 - 新增 ArticleUpdateTest.java 和 ArticleDeleteTest.java。
 - 优化文章新增功能，返回自动生成的 ID。
 - 完成 JDBC 基础 CRUD 功能及运行测试。
+
+## Day 12 - JDBC 方法封装与互动题卡（2026.12.27）
+
+### 学习内容
+- 学习 DAO 数据访问层及方法封装。
+- 巩固构造方法、this 和对象返回值。
+- 理解 Scanner 的输入与换行处理。
+
+### 项目进展
+- 新增 Article、ArticleDao 和 ArticleDaoTest 类。
+- 实现按 ID 查询并返回 Article 对象。
+- 完成互动翻牌题卡功能及四项功能测试。
